@@ -6657,5 +6657,31 @@
     "url": "https://gnzrealty.com/home/5043-drayton-ln-concord-nc-28027-d9ae9660",
     "image": "images/d-5043-drayton-ln-dallas.jpg",
     "kind": "house"
+  },
+  {
+    "id": "sunbeam-farm-cherryville",
+    "address": "Sunbeam Farm Rd (Parcel 3)",
+    "city": "Cherryville",
+    "state": "NC",
+    "zip": "28021",
+    "price": 79999,
+    "acres": 2.07,
+    "sqft": null,
+    "beds": null,
+    "baths": null,
+    "year": null,
+    "tracks": [
+      "B"
+    ],
+    "status": "active",
+    "garage": null,
+    "hoa": false,
+    "driveMin": 45,
+    "driveMax": 60,
+    "notes": "NEW Mon Nov 30 afternoon (MLS CAR4446676) · Gaston Co. · parcel 3 of 3, listing says ~2.4ac +/- (MLS 2.072ac) · mostly cleared · perc tested for conventional gravity septic · well needed · seller Key Builders (build with seller) · no HOA fee listed",
+    "safety": null,
+    "url": "https://gnzrealty.com/home/0-sunbeam-farm-rd-cherryville-nc-28021-da3f3b6b",
+    "image": "images/sunbeam-farm-cherryville.svg",
+    "kind": "land"
   }
 ]
