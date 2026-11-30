@@ -3864,12 +3864,12 @@
     "tracks": [
       "B"
     ],
-    "status": "off_market",
+    "status": "pending",
     "garage": null,
     "hoa": false,
     "driveMin": 40,
     "driveMax": 55,
-    "notes": "Active→Canceled Sat Nov 14 afternoon (off market) · NEW to board Fri Oct 30 midday: price cut $349,000 → $299,000 (~10:59 AM ET, MLS CAR4408180, listed Jul 31) brings it under the land cap · Catawba County side of Denver, ~3 mi to Hwy 16/150 · fully wooded ~10 acres · county road frontage · well + septic needed · no HOA · zoning allows up to 4 homes on 1-acre lots · \"motivated seller\"",
+    "notes": "Active→Canceled Sat Nov 14 afternoon (off market) · NEW to board Fri Oct 30 midday: price cut $349,000 → $299,000 (~10:59 AM ET, MLS CAR4408180, listed Jul 31) brings it under the land cap · Catawba County side of Denver, ~3 mi to Hwy 16/150 · fully wooded ~10 acres · county road frontage · well + septic needed · no HOA · zoning allows up to 4 homes on 1-acre lots · \"motivated seller\" · Mon Nov 30: back on MLS as Pending (~$299,000; listing page shows Pending sale 11/30)",
     "safety": null,
     "url": "https://gnzrealty.com/home/5018-grassy-creek-rd-denver-nc-28037-ecb56fd5",
     "image": "images/grassy-creek-5018.jpg",
@@ -4246,7 +4246,7 @@
     "city": "York",
     "state": "SC",
     "zip": "29745",
-    "price": 300000,
+    "price": 275000,
     "acres": 5.07,
     "sqft": null,
     "beds": null,
@@ -4255,12 +4255,12 @@
     "tracks": [
       "B"
     ],
-    "status": "hold",
+    "status": "active",
     "garage": null,
     "hoa": false,
     "driveMin": 40,
     "driveMax": 55,
-    "notes": "Active → Hold Sun Nov 15 (live page shows Hold, not off market) · Price cut $350,000→$300,000 Wed Nov 4 (~4:05 PM ET per MLS), now at top of Track B budget · MLS CAR4433915 · ~8 min to downtown Clover · septic installed (3+ bed) + private well · former Bolins used tire shop: old shop/commercial building with HVAC + bath, livable 3bd/2ba manufactured home, outbuildings, ATV trails · sold AS IS · no HOA · former tire-shop use: ask about environmental history · drive time est., verify",
+    "notes": "Active → Hold Sun Nov 15 (live page shows Hold, not off market) · Price cut $350,000→$300,000 Wed Nov 4 (~4:05 PM ET per MLS), now at top of Track B budget · MLS CAR4433915 · ~8 min to downtown Clover · septic installed (3+ bed) + private well · former Bolins used tire shop: old shop/commercial building with HVAC + bath, livable 3bd/2ba manufactured home, outbuildings, ATV trails · sold AS IS · no HOA · former tire-shop use: ask about environmental history · drive time est., verify · Mon Nov 30 afternoon: Hold → Active again, price cut $300,000 → $275,000 (−$25k; MLS price change ~2:39 PM ET; relisted CAR4433915)",
     "safety": null,
     "url": "https://gnzrealty.com/home/2399-highway-161-hw-york-sc-29745-526e7969",
     "image": "images/hwy161-2399.jpg",
