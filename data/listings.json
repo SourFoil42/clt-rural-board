@@ -109,7 +109,7 @@
     "city": "Lincolnton",
     "state": "NC",
     "zip": "28092",
-    "price": 365000,
+    "price": 364999,
     "acres": 2.85,
     "sqft": 1753,
     "beds": 3,
@@ -118,14 +118,14 @@
     "tracks": [
       "A"
     ],
-    "status": "off_market",
+    "status": "active",
     "garage": "Attached 2-car",
     "hoa": false,
     "driveMin": 40,
     "driveMax": 55,
-    "notes": "Wed Dec 2 AM: Active → Off Market (gnzrealty page removed/404) · RELISTED Off Market→Active Thu Oct 15 evening at $365,000 (was $369,999 before Oct 5 off-market) · MLS CAR4435114 · New construction on 2.85 wooded acres · attached 2-car · no city taxes · no HOA · under Track C sqft · priced below recent appraisal per remarks",
+    "notes": "Wed Dec 2 AM: still Active (gnzrealty slug 404'd; live at Mooresville Realty) · list $365,000→$364,999 · RELISTED Off Market→Active Thu Oct 15 evening at $365,000 (was $369,999 before Oct 5 off-market) · MLS CAR4435114 · New construction on 2.85 wooded acres · attached 2-car · no city taxes · no HOA · under Track C sqft · priced below recent appraisal per remarks",
     "safety": null,
-    "url": "https://gnzrealty.com/home/1134-lyndsey-brooke-ct-lincolnton-nc-28092-a3156e8d",
+    "url": "https://www.mooresvillerealty.com/property/4435114/",
     "image": "images/lyndsey-brooke.jpg",
     "kind": "house"
   },
@@ -872,14 +872,14 @@
     "tracks": [
       "B"
     ],
-    "status": "off_market",
+    "status": "active",
     "garage": null,
     "hoa": false,
     "driveMin": 40,
     "driveMax": 55,
-    "notes": "Wed Dec 2 AM: Active → Off Market (gnzrealty page removed/404) · NEW Oct 3 · no well/septic yet · borders proposed Carolina Lithium mine",
+    "notes": "Wed Dec 2 AM: still Active (gnzrealty slug 142713fb still 404; live at Mooresville Realty MLS 4427616) · NEW Oct 3 · no well/septic yet · borders proposed Carolina Lithium mine",
     "safety": null,
-    "url": "https://gnzrealty.com/home/0-hephzibah-church-rd-crouse-nc-28033-142713fb",
+    "url": "https://www.mooresvillerealty.com/property/4427616/",
     "image": "images/hephzibah-church.jpg",
     "kind": "land"
   },
@@ -2862,7 +2862,7 @@
   },
   {
     "id": "sierra-4832",
-    "address": "4832 Sierra Dr",
+    "address": "4932 Sierra Dr",
     "city": "Maiden",
     "state": "NC",
     "zip": "28650",
@@ -2875,14 +2875,14 @@
     "tracks": [
       "B"
     ],
-    "status": "off_market",
+    "status": "active",
     "garage": null,
     "hoa": false,
     "driveMin": 45,
     "driveMax": 55,
-    "notes": "Wed Dec 2 AM: Active → Off Market (gnzrealty page removed/404) · NEW Mon Oct 19 afternoon (MLS CAR4431663, listed Oct 19, Realty One Group Revolution) · 1.06ac wooded homesite in established Sierra Dr neighborhood · ~130 ft road frontage × ~355 ft deep · MLS water field says well, sewer N/A (septic likely needed) · no HOA · Catawba Co.",
+    "notes": "Wed Dec 2 AM: still Active; address corrected 4832→4932 Sierra Dr (old gnz slug 404'd; live page is 4932) · NEW Mon Oct 19 afternoon (MLS CAR4431663, listed Oct 19, Realty One Group Revolution) · 1.06ac wooded homesite in established Sierra Dr neighborhood · ~130 ft road frontage × ~355 ft deep · MLS water field says well, sewer N/A (septic likely needed) · no HOA listed · Catawba Co.",
     "safety": null,
-    "url": "https://gnzrealty.com/home/4832-sierra-dr-maiden-nc-28650-6ebb46ee",
+    "url": "https://gnzrealty.com/home/4932-sierra-dr-maiden-nc-28650-6ebb46ee",
     "image": "images/sierra-4832.jpg",
     "kind": "land"
   },
