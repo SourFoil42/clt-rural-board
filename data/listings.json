@@ -6683,5 +6683,31 @@
     "url": "https://gnzrealty.com/home/0-sunbeam-farm-rd-cherryville-nc-28021-da3f3b6b",
     "image": "images/sunbeam-farm-cherryville.svg",
     "kind": "land"
+  },
+  {
+    "id": "e-693-goldflower-dr-rock-hill",
+    "address": "693 Goldflower Dr",
+    "city": "Rock Hill",
+    "state": "SC",
+    "zip": "29732",
+    "price": 312500,
+    "acres": 0.21,
+    "sqft": 1324,
+    "beds": 3,
+    "baths": 2.5,
+    "year": 2005,
+    "tracks": [
+      "E"
+    ],
+    "status": "coming_soon",
+    "garage": "Attached 2-car, front-facing",
+    "hoa": true,
+    "driveMin": null,
+    "driveMax": null,
+    "notes": "TRACK E (buy in rental towns) · NEW Wed Dec 2 AM · Coming Soon, MLS CAR4446492 · fence: remarks \"private, fenced backyard\" + MLS Fence field Back Yard/Fenced/Privacy (gnz Fencing field says None — verify) · garage: Attached Garage, Garage Faces Front, 2 spaces · Ridge Pointe, HOA $55/mo, cul-de-sac, screened porch · no listing photo yet (placeholder)",
+    "safety": null,
+    "url": "https://gnzrealty.com/home/693-goldflower-dr-rock-hill-sc-29732-16591f35",
+    "image": "images/e-693-goldflower-dr-rock-hill.jpg",
+    "kind": "house"
   }
 ]
