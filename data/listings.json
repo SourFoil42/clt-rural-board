@@ -275,12 +275,12 @@
       "C",
       "D"
     ],
-    "status": "active",
+    "status": "under_contract",
     "garage": "Detached 2-car utility bldg",
     "hoa": false,
     "driveMin": 35,
     "driveMax": 45,
-    "notes": "Price cut $304,200→$289,900 Mon Nov 2 (MLS CAR4404021) + seller offering $8,000 closing costs · gnz: https://gnzrealty.com/home/5728-walker-way-28-kings-mountain-nc-28086-7d14b366 · ~1,200sf detached utility building w/ garage doors (2022) · current remarks do not mention fencing — verify fence for Track D · Court-ordered sale · listing text says chain-link fencing",
+    "notes": "Price cut $304,200→$289,900 Mon Nov 2 (MLS CAR4404021) + seller offering $8,000 closing costs · gnz: https://gnzrealty.com/home/5728-walker-way-28-kings-mountain-nc-28086-7d14b366 · ~1,200sf detached utility building w/ garage doors (2022) · current remarks do not mention fencing — verify fence for Track D · Court-ordered sale · listing text says chain-link fencing · Thu Dec 3 afternoon: Active → Under Contract (gnzrealty feed)",
     "safety": null,
     "url": "https://www.coldwellbankerhomes.com/nc/kings-mountain/5728-walker-way-28/pid_72528203/",
     "image": "images/walker-way-5728.jpg",
@@ -6889,6 +6889,32 @@
     "safety": null,
     "url": "https://www.realtor.com/realestateandhomes-detail/302-Boysenberry-Dr_China-Grove_NC_28023_M51421-45270",
     "image": "images/e-302-boysenberry-dr-china-grove.jpg",
+    "kind": "house"
+  },
+  {
+    "id": "erinbrook-726",
+    "address": "726 Erinbrook Ct",
+    "city": "York",
+    "state": "SC",
+    "zip": "29745",
+    "price": 290000,
+    "acres": 0.14,
+    "sqft": 1526,
+    "beds": 3,
+    "baths": 3,
+    "year": 2007,
+    "tracks": [
+      "D"
+    ],
+    "status": "active",
+    "garage": "Attached 2-car",
+    "hoa": true,
+    "driveMin": 45,
+    "driveMax": 55,
+    "notes": "NEW Thu Dec 3 afternoon (MLS CAR4447628) · remarks: “The fenced backyard is a private retreat” · MLS Fencing field says None, so verify fence on site · Garage Spaces 2, attached · HOA $110 annually",
+    "safety": null,
+    "url": "https://gnzrealty.com/home/726-erinbrook-ct-york-sc-29745-bf01f237",
+    "image": "images/erinbrook-726.jpg",
     "kind": "house"
   }
 ]
