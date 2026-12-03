@@ -4671,12 +4671,12 @@
     "tracks": [
       "B"
     ],
-    "status": "under_contract",
+    "status": "active",
     "garage": null,
     "hoa": false,
     "driveMin": 35,
     "driveMax": 50,
-    "notes": "NEW Tue Nov 10 afternoon (MLS CAR4440790) · land · no HOA · drive time est., verify · gnz slug corrected Sun Nov 15 weekly ranking to include #6 (same hash 8a991927) · Thu Nov 26 AM: Active → Under Contract",
+    "notes": "NEW Tue Nov 10 afternoon (MLS CAR4440790) · land · no HOA · drive time est., verify · gnz slug corrected Sun Nov 15 weekly ranking to include #6 (same hash 8a991927) · Thu Nov 26 AM: Active → Under Contract · Thu Dec 3 AM: Under Contract → Active again",
     "safety": null,
     "url": "https://gnzrealty.com/home/0-crowders-creek-rd-6-kings-mountain-nc-28086-8a991927",
     "image": "images/crowders-creek-rd.jpg",
@@ -5711,12 +5711,12 @@
     "tracks": [
       "E"
     ],
-    "status": "coming_soon",
+    "status": "active",
     "garage": "Attached 2-car",
     "hoa": true,
     "driveMin": null,
     "driveMax": null,
-    "notes": "TRACK E (buy in rental towns) · NEW sweep Wed Nov 25 · fence: Fencing field: Back Yard · garage: Garage Faces Front · subdivision Clover Meadows · HOA $225/yr (~$19/mo) · sqft not listed",
+    "notes": "TRACK E (buy in rental towns) · NEW sweep Wed Nov 25 · fence: Fencing field: Back Yard · garage: Garage Faces Front · subdivision Clover Meadows · HOA $225/yr (~$19/mo) · sqft not listed · Thu Dec 3 AM: Coming Soon → Active",
     "safety": null,
     "url": "https://gnzrealty.com/home/6085-shamrock-green-dr-341-clover-sc-29710-3002d323",
     "image": "images/e-6085-shamrock-green-dr-341-clover.jpg",
@@ -5737,12 +5737,12 @@
     "tracks": [
       "E"
     ],
-    "status": "active",
+    "status": "expired",
     "garage": "Detached 2-car",
     "hoa": true,
     "driveMin": null,
     "driveMax": null,
-    "notes": "TRACK E (buy in rental towns) · NEW sweep Wed Nov 25 · fence: Fencing field: Back Yard, Fenced, Full, Privacy · garage: Detached Garage | Detached Garage, On Street, Parking Space(s) | On Street · subdivision Monteith Park · HOA $274.62/mo · townhome",
+    "notes": "TRACK E (buy in rental towns) · NEW sweep Wed Nov 25 · fence: Fencing field: Back Yard, Fenced, Full, Privacy · garage: Detached Garage | Detached Garage, On Street, Parking Space(s) | On Street · subdivision Monteith Park · HOA $274.62/mo · townhome · Thu Dec 3 AM: Active → Expired",
     "safety": null,
     "url": "https://gnzrealty.com/home/1023-white-point-dr-huntersville-nc-28078-1dca77be",
     "image": "images/e-1023-white-point-dr-huntersville.jpg",
@@ -6647,12 +6647,12 @@
     "tracks": [
       "D"
     ],
-    "status": "active",
+    "status": "under_contract",
     "garage": "2-car (front-facing)",
     "hoa": true,
     "driveMin": null,
     "driveMax": null,
-    "notes": "Track D · Coming Soon → Active Sat Nov 28 · fenced backyard per remarks (pergola + fenced backyard) · MLS garage_spaces 2 · HOA $226/yr · Hawick Commons · CAR4446312 · Sat Nov 28 midday: still Active; listing city/URL corrected Dallas → Concord (Cabarrus County), not off market",
+    "notes": "Track D · Coming Soon → Active Sat Nov 28 · fenced backyard per remarks (pergola + fenced backyard) · MLS garage_spaces 2 · HOA $226/yr · Hawick Commons · CAR4446312 · Sat Nov 28 midday: still Active; listing city/URL corrected Dallas → Concord (Cabarrus County), not off market · Thu Dec 3 AM: Active → Under Contract",
     "safety": null,
     "url": "https://gnzrealty.com/home/5043-drayton-ln-concord-nc-28027-d9ae9660",
     "image": "images/d-5043-drayton-ln-dallas.jpg",
