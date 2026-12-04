@@ -3074,7 +3074,7 @@
   "city": "Dallas",
   "state": "NC",
   "zip": "28034",
-  "price": 375000,
+  "price": 374900,
   "acres": 0.58,
   "sqft": 1692,
   "beds": 3,
@@ -5943,12 +5943,12 @@
   "tracks": [
    "E"
   ],
-  "status": "active",
+  "status": "under_contract",
   "garage": "Detached 2-car",
   "hoa": true,
   "driveMin": null,
   "driveMax": null,
-  "notes": "TRACK E (buy in rental towns) \u00b7 NEW sweep Wed Nov 25 \u00b7 fence: Fencing field: Back Yard, Fenced \u00b7 text: \"Step outside to enjoy the fully fenced backyard offering a spacious lawn, patio, mature landscaping, and plenty of room for outdoor entertaining, gardening, or\" \u00b7 garage: Detached Garage | Driveway | Driveway, Detached Garage, Garage Faces Rear \u00b7 subdivision Douglas Park \u00b7 HOA $475/yr (~$40/mo)",
+  "notes": "Active\u2192Under Contract Fri Dec 4 midday (live gnz) \u00b7 TRACK E (buy in rental towns) \u00b7 NEW sweep Wed Nov 25 \u00b7 fence: Fencing field: Back Yard, Fenced \u00b7 text: \"Step outside to enjoy the fully fenced backyard offering a spacious lawn, patio, mature landscaping, and plenty of room for outdoor entertaining, gardening, or\" \u00b7 garage: Detached Garage | Driveway | Driveway, Detached Garage, Garage Faces Rear \u00b7 subdivision Douglas Park \u00b7 HOA $475/yr (~$40/mo)",
   "safety": null,
   "url": "https://gnzrealty.com/home/13106-kennerly-dr-huntersville-nc-28078-d3d2c199",
   "image": "images/e-13106-kennerly-dr-huntersville.jpg",
@@ -6941,6 +6941,59 @@
   "safety": null,
   "url": "https://gnzrealty.com/home/232-olney-church-rd-gastonia-nc-28052-3115e3ae",
   "image": "images/232-olney-church-rd-gastonia.jpg",
+  "kind": "house"
+ },
+ {
+  "id": "252-dewars-dr-14-rock-hill",
+  "address": "252 Dewars Dr #14",
+  "city": "Rock Hill",
+  "state": "SC",
+  "zip": "29730",
+  "price": 305000,
+  "acres": 0.33,
+  "sqft": 1514,
+  "beds": 3,
+  "baths": 2,
+  "year": 1998,
+  "tracks": [
+   "D",
+   "E"
+  ],
+  "status": "active",
+  "garage": "Attached 2-car",
+  "hoa": true,
+  "driveMin": null,
+  "driveMax": null,
+  "notes": "NEW Fri Dec 4 midday (MLS CAR4446560) \u00b7 Track D + E \u00b7 remarks: \"fully fenced in backyard\" (MLS Fencing field blank, so verify) \u00b7 attached 2-car garage \u00b7 Highland Creek \u00b7 HOA $100/yr \u00b7 corner lot \u00b7 city water, public sewer",
+  "safety": null,
+  "url": "https://gnzrealty.com/home/252-dewars-dr-14-rock-hill-sc-29730-3d1b5ca2",
+  "image": "images/252-dewars-dr-14-rock-hill.jpg",
+  "kind": "house"
+ },
+ {
+  "id": "438-cox-lake-rd-stanley",
+  "address": "438 Cox Lake Rd",
+  "city": "Stanley",
+  "state": "NC",
+  "zip": "28164",
+  "price": 379500,
+  "acres": 1.26,
+  "sqft": 2135,
+  "beds": 4,
+  "baths": 3,
+  "year": 1982,
+  "tracks": [
+   "C"
+  ],
+  "status": "active",
+  "garage": "Attached 2-car",
+  "hoa": false,
+  "driveMin": 30,
+  "driveMax": 45,
+  "notes": "NEW Fri Dec 4 midday (MLS CAR4425433) \u00b7 Track C \u00b7 4 bd / 3 ba \u00b7 attached 2-car garage \u00b7 well + septic \u00b7 unfinished basement, wraparound porch, near creek \u00b7 no HOA \u00b7 no fence stated",
+  "safety": null,
+  "url": "https://gnzrealty.com/home/438-cox-lake-rd-stanley-nc-28164-6074f166",
+  "image": "images/438-cox-lake-rd-stanley.jpg",
   "kind": "house"
  }
 ]
